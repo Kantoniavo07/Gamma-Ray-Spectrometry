@@ -66,7 +66,7 @@ A Gaussian function combined with a linear background is then fitted to the sele
 
 The Full Width at Half Maximum is calculated using:
 
-$$FWHM=2\sqrt{2\ln(2)}\,\sigma$$
+$$FWHM=2\sqrt{2\ln(2)}\\sigma$$
 
 The energy resolution is determined from:
 
